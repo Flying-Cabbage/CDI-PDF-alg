@@ -1,0 +1,1 @@
+The CDI-PDF.cy file is the main program of the article. Import the corresponding dataset into the main function and set the pruning ratio and parameter range to seamlessly start training the deep forest pruning model
